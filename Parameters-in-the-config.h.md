@@ -1,15 +1,15 @@
-`/place all your personal configurations here and keep this file when updating!
-#ifndef CONFIG_H
-#define CONFIG_H
-#include "stdint.h"
-
-#define DISPLAY_TYPE_KINGMETER_618U (1<<4)                  // King-Meter 618U protocol (KM5s, EBS-LCD2, J-LCD, SW-LCD)
+#define DISPLAY_TYPE_KINGMETER_618U (1<<4)                  // King-Meter 618U protocol (J-LCD)
 #define DISPLAY_TYPE_KINGMETER_901U (1<<8)                  // King-Meter 901U protocol (KM5s)
 #define DISPLAY_TYPE_KINGMETER      (DISPLAY_TYPE_KINGMETER_618U|DISPLAY_TYPE_KINGMETER_901U)
-#define DISPLAY_TYPE DISPLAY_TYPE_KINGMETER_901U
 
-#define wheel_circumference 2.202 	//wheel circumference in m
-#define THROTTE_OFFSET 200//1210 			//ADC-value at closed throttle 670 for throttle, 1255 for TS
+**#define DISPLAY_TYPE DISPLAY_TYPE_KINGMETER_901U**
+
+Type copy the right display type here.
+
+**#define wheel_circumference 2.202** 	        //wheel circumference in m
+
+**#define THROTTE_OFFSET 1210 **		//ADC-value at closed throttle 
+
 #define TS_COEF 2000				//coefficient for torque-sensor-mode
 //#define TS_MODE						//Torquesensor-Mode
 #define PAS_TIMEOUT 12000			//time tics @ 16kHz untils motor stops
@@ -46,4 +46,3 @@
 
 #define _T 2048
 
-#endif`
