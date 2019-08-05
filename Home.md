@@ -25,3 +25,5 @@ In the recent master, you need to adjust the phase current offset values manuall
 
 **Caution: all of this project is highly experimental and all you are doing is on your own risk!**
 
+https://www.youtube.com/embed/iYRHn77PX7U?wmode=opaque&start=0
+
