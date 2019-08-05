@@ -1,6 +1,6 @@
 lines, that are not described here don't have to be adjusted
 
-**#define DISPLAY_TYPE DISPLAY_TYPE_KINGMETER_901U** //Type copy the right display type here.
+**#define DISPLAY_TYPE DISPLAY_TYPE_KINGMETER_901U** //copy the right display type here.
 
 **#define wheel_circumference 2.202** 	        //wheel circumference in m
 
