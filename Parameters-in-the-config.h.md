@@ -1,12 +1,6 @@
-#define DISPLAY_TYPE_KINGMETER_618U (1<<4)                  // King-Meter 618U protocol (J-LCD)
+lines, that are not described here don't have to be adjusted
 
-#define DISPLAY_TYPE_KINGMETER_901U (1<<8)                  // King-Meter 901U protocol (KM5s)
-
-#define DISPLAY_TYPE_KINGMETER      (DISPLAY_TYPE_KINGMETER_618U|DISPLAY_TYPE_KINGMETER_901U)
-
-**#define DISPLAY_TYPE DISPLAY_TYPE_KINGMETER_901U**
-
-Type copy the right display type here.
+**#define DISPLAY_TYPE DISPLAY_TYPE_KINGMETER_901U** //Type copy the right display type here.
 
 **#define wheel_circumference 2.202** 	        //wheel circumference in m
 
@@ -14,7 +8,7 @@ Type copy the right display type here.
 
 **#define TS_COEF 2000**	                //coefficient for torque-sensor-mode
 
-**#define TS_MODE**				//Torquesensor-Mode
+**#define TS_MODE**				//Torquesensor-Mode, comment out this line, if you want to use current levels.
 
 **#define PAS_TIMEOUT 12000**			//time tics @ 16kHz untils motor stops
 
@@ -49,5 +43,5 @@ Type copy the right display type here.
 
 **#define RESISTANCE 3500LL**                            // *10^4  0.35			//Ohm = V/A
 
-**#define _T 2048**                                       // value of in Timer1 configuration
+
 
