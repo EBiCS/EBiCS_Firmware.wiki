@@ -47,7 +47,7 @@ Type copy the right display type here.
 
 **#define INDUCTANCE	12LL**                            //  *10^4 0.0012			//H = V*s/A
 
-**#define RESISTANCE 3500LL **                            // *10^4  0.35			//Ohm = V/A
+**#define RESISTANCE 3500LL**                            // *10^4  0.35			//Ohm = V/A
 
 **#define _T 2048**                                       // value of in Timer1 configuration
 
