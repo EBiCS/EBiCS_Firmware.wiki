@@ -47,7 +47,7 @@ lines, that are not described here don't have to be adjusted
 To run the motor, you have to adjust some paramters first:
 phase current offsets: 
 1. flash the firmware, but don't try to run the motor yet.
-2. connect a USB-to UART converter (or a bluetooth module) to the display connector. 
+2. connect a USB-to UART converter (or a bluetooth module) to the display connector, see the [tutorial for the Kunteng](https://github.com/stancecoke/BMSBattery_S_controllers_firmware/wiki/07---The-Diagnostics-Mode), it's the same there. 
 3. make sure, that the debug infos are sent in the main.c (about line 385) This lines must be commented out later, if you want to use a display.
 4. power the controller just by the STLink, look at the data that is sent from the controller. (e.g. with HTerm for windows or Blueterm on android, if you use a BT-module.
 The sent parameters are (at the moment Aug. 7th 2019):
