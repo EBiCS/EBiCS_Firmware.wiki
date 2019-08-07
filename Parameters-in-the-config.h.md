@@ -44,4 +44,27 @@ lines, that are not described here don't have to be adjusted
 **#define RESISTANCE 3500LL**                            // *10^4  0.35			//Ohm = V/A
 
 
+To run the motor, you have to adjust some paramters first:
+phase current offsets: 
+1. flash the firmware, but don't try to run the motor yet.
+2. connect a USB-to UART converter (or a bluetooth module) to the display connector. 
+3. make sure, that the debug infos are sent in the main.c (about line 385) This lines must be commented out later, if you want to use a display.
+4. power the controller just by the STLink, look at the data that is sent from the controller. (e.g. with HTerm for windows or Blueterm on android, if you use a BT-module.
+The sent parameters are (at the moment Aug. 7th 2019):
+
+motor current iq, duty cycle (0 ... 2048), current target iq, timing of current sampling, phase B current ADC value from injected conversion, phase A current ADC value from regular conversion, phase B value, phase C value.
+
+5. Values will scatter slightly, copy the values of phase A, B, C to the offset values in the config.h
+
+6. Switch on the voltage (preferred with a lab power supply with about 3A max current. If you only have a battery, make sure to use a proper fuse to minimize the risk of damaged controller/motor/battery.
+
+7. check again, if the adc values are still the same, adjust the config again, if the values differ.
+
+8. motor phase and hallsensor connection: you have to find the proper combination. I don't have a e-bike from an OEM, so I can't check the origin wiring. If the wires can't be swapped easily because of the used plugs (e.g. Higo) we will have to do the swap in the code.
+
+9. adjusting the motor specific angle: play around with the value and find the value, the motor draws lowest current at idle run (full throttle, no load). The current should be lower than 1 A.
+
+
+
+
 
