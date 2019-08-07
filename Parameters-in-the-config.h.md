@@ -52,7 +52,7 @@ phase current offsets:
 4. power the controller just by the STLink, look at the data that is sent from the controller. (e.g. with HTerm for windows or Blueterm on android, if you use a BT-module.
 The sent parameters are (at the moment Aug. 7th 2019):
 
-motor current iq (processed adc values, not physical amps), duty cycle (0 ... 2048), current target iq, timing of current sampling, phase B current ADC value from injected conversion, phase A current ADC value from regular conversion, phase B value, phase C value.
+motor current iq (processed adc values, not physical amps), duty cycle (0 ... 2048), current target iq, timing of current sampling, phase current ADC value from injected conversion, phase A current ADC value from regular conversion, phase B value, phase C value.
 
 5. Values will scatter slightly, copy the values of phase A, B, C to the offset values in the config.h
 
