@@ -20,8 +20,8 @@ Here are the necessary steps to flash the firmware to your controller.
 
 7. You have to disable the write protection of the controller once, this will delete the original firmware and can't be undone. You can use the [ST-Link utility](https://www.st.com/en/development-tools/stsw-link004.html), see [figure 19 of the manual](https://www.st.com/content/ccc/resource/technical/document/user_manual/e6/10/d8/80/d6/1d/4a/f2/CD00262073.pdf/files/CD00262073.pdf/jcr:content/translations/en.CD00262073.pdf)
 
-8. Edit the settings in the config.h according to your needs and then press the "Run" button to compile and flash the firmware. 
-In the recent master, you need to adjust the phase current offset values manually.
+8. Edit the [settings in the config.h](https://github.com/stancecoke/LishuiFOC/wiki/Parameters-in-the-config.h) according to your needs and then press the "Run" button to compile and flash the firmware. 
+
 
 **Caution: all of this project is highly experimental and all you are doing is on your own risk!**
 
