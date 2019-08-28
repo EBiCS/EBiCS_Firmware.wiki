@@ -4,7 +4,7 @@ Here are the necessary steps to flash the firmware to your controller.
 
 1. Make sure, that your controller uses the STM32FEB KC6T6 processor
 
-2. Make sure, the you can find the three shunts and the OP on the PCB. Your PCB can look completely different, it's only important, that you can find the components.
+2. Make sure, the you can find the three shunts, three halfbridge-drivers and the OP on the PCB. Your PCB can look completely different, it's only important, that you can find the components.
 
 ![Photo of PCB](https://www.pedelecforum.de/forum/index.php?attachments/upload_2019-3-14_21-16-4-png.237133/)
 3. Wire the STLink-V2 to the white connector, or directly to the PCB.
@@ -22,6 +22,7 @@ Here are the necessary steps to flash the firmware to your controller.
 
 8. Edit the [settings in the config.h](https://github.com/stancecoke/LishuiFOC/wiki/Parameters-in-the-config.h) according to your needs and then press the "Run" button to compile and flash the firmware. 
 
+9. Essential for motors with hallsensors is the setting of SPEC_ANGLE. If you set the Display-Type to "DISPLAY_TYPE_DEBUG" the controller runs a diagnostics procedere to determine the angle at startup. The value is printed via UART. Make sure, that the wheel can turn free without load during the autodetect procedere.
 
 **Caution: all of this project is highly experimental and all you are doing is on your own risk!**
 
