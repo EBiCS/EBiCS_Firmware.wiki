@@ -27,12 +27,6 @@ lines, that are not described here don't have to be adjusted
 
 **#define SPEC_ANGLE  -357913941L**	//motor specific angle, refer to chapter 8.3.3 maped to 2^31
 
-**#define OFFSET_A 1025** 				//Offset of current sensing phase A
-
-**#define OFFSET_B 1022**				//Offset of current sensing phase B
-
-**#define OFFSET_C 1042**				//Offset of current sensing phase C
-
 **#define CAL_V 7LL**			                // 1V / 40 digits ADC, *1/Sqrt(3) /2048 max DutyCycle
 
 **#define CAL_I 5LL**					// 1A / 20 digits ADC
@@ -48,21 +42,15 @@ To run the motor, you have to adjust some paramters first:
 phase current offsets: 
 1. flash the firmware, but don't connect the motor yet.
 2. connect a USB-to UART converter (or a bluetooth module) to the display connector, see the [tutorial for the Kunteng](https://github.com/stancecoke/BMSBattery_S_controllers_firmware/wiki/07---The-Diagnostics-Mode), it's the same there. 
-3. make sure, that the debug infos are sent in the main.c (about line 385) This lines must be commented out later, if you want to use a display.
+3. Set the display type to DEBUG.
 4. power the controller just by the STLink, look at the data that is sent from the controller. (e.g. with HTerm for windows or Blueterm on android, if you use a BT-module.
 The sent parameters are (at the moment Aug. 7th 2019):
 
 motor current iq (processed adc values, not physical amps), duty cycle (0 ... 2048), current target iq, timing of current sampling, phase current ADC value from injected conversion, phase A current ADC value from regular conversion, phase B value, phase C value.
 
-5. Values will scatter slightly, copy the values of phase A, B, C to the offset values in the config.h
+5. motor phase and hallsensor connection: you have to find the proper combination. I don't have a e-bike from an OEM, so I can't check the origin wiring. If the wires can't be swapped easily because of the used plugs (e.g. Higo) we will have to do the swap in the code.
 
-6. Switch on the voltage (preferred with a lab power supply with about 3A max current. If you only have a battery, make sure to use a proper fuse to minimize the risk of damaged controller/motor/battery.
 
-7. check again, if the adc values are still the same, adjust the config again, if the values differ.
-
-8. motor phase and hallsensor connection: you have to find the proper combination. I don't have a e-bike from an OEM, so I can't check the origin wiring. If the wires can't be swapped easily because of the used plugs (e.g. Higo) we will have to do the swap in the code.
-
-9. adjusting the motor specific angle: play around with the value and find the value, the motor draws lowest current at idle run (full throttle, no load). The current should be lower than 1 A.
 
 
 
