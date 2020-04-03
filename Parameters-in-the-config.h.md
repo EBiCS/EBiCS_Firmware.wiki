@@ -38,17 +38,13 @@ lines, that are not described here don't have to be adjusted
 **#define RESISTANCE 3500LL**                            // *10^4  0.35			//Ohm = V/A
 
 
-To run the motor, you have to adjust some paramters first:
-phase current offsets: 
-1. flash the firmware, but don't connect the motor yet.
+To run the motor, you have to adjust some parameters first:
+
+1. flash the firmware
 2. connect a USB-to UART converter (or a bluetooth module) to the display connector, see the [tutorial for the Kunteng](https://github.com/stancecoke/BMSBattery_S_controllers_firmware/wiki/07---The-Diagnostics-Mode), it's the same there. 
 3. Set the display type to DEBUG.
-4. power the controller just by the STLink, look at the data that is sent from the controller. (e.g. with HTerm for windows or Blueterm on android, if you use a BT-module.
-The sent parameters are (at the moment Aug. 7th 2019):
-
-motor current iq (processed adc values, not physical amps), duty cycle (0 ... 2048), current target iq, timing of current sampling, phase current ADC value from injected conversion, phase A current ADC value from regular conversion, phase B value, phase C value.
-
-5. motor phase and hallsensor connection: you have to find the proper combination. I don't have a e-bike from an OEM, so I can't check the origin wiring. If the wires can't be swapped easily because of the used plugs (e.g. Higo) we will have to do the swap in the code.
+4. motor phase and hallsensor connection: you have to find the proper combination. I don't have a e-bike from an OEM, so I can't check the origin wiring. If the wires can't be swapped easily because of the used plugs (e.g. Higo) we will have to do the swap in the code.
+5. Power up the system with the wheel in the air, the controller will do a autodetection procedere and the motor specific angle is printed via UART. Copy this value to the configurator/config.h, then you can set the firmware to the right display type.
 
 
 
