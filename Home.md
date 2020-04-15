@@ -38,7 +38,7 @@ In eclipse, you have to adjust the reset setting:
 
 ### Main parameter to be adjusted to your individual motor
 
-Essential for motors with hallsensors is the setting of SPEC_ANGLE. If you set the Display-Type to "DISPLAY_TYPE_DEBUG" the controller runs a diagnostics procedere to determine the angle at startup. The value is printed via UART. Make sure, that the wheel can turn free without load during the autodetect procedere.
+Essential for motors with hallsensors is the setting of SPEC_ANGLE. If you set the Display-Type to "DISPLAY_TYPE_DEBUG" the controller runs a diagnostics procedere to determine the angle at startup. The value is printed via UART@56000BAUD. Make sure, that the wheel can turn free without load during the autodetect procedere.
 
 **Caution: all of this project is highly experimental and all you are doing is on your own risk!**
 
