@@ -2,7 +2,7 @@ lines, that are not described here don't have to be adjusted
 
 **#define DISPLAY_TYPE DISPLAY_TYPE_KINGMETER_901U** //copy the right display type here.
 
-**#define wheel_circumference 2.202** 	        //wheel circumference in mm
+**#define wheel_circumference 2202** 	        //wheel circumference in mm
 
 **#define THROTTE_OFFSET 1210**		        //ADC-value at closed throttle 
 
@@ -44,7 +44,7 @@ To run the motor, you have to adjust some parameters first:
 2. connect a USB-to UART converter (or a bluetooth module) to the display connector, see the [tutorial for the Kunteng](https://github.com/stancecoke/BMSBattery_S_controllers_firmware/wiki/07---The-Diagnostics-Mode), it's the same there. 
 3. Set the display type to DEBUG.
 4. motor phase and hallsensor connection: you have to find the proper combination. I don't have a e-bike from an OEM, so I can't check the origin wiring. If the wires can't be swapped easily because of the used plugs (e.g. Higo) we will have to do the swap in the code.
-5. Power up the system with the wheel in the air, the controller will do a autodetection procedere and the motor specific angle is printed via UART. Copy this value to the configurator/config.h, then you can set the firmware to the right display type.
+5. Power up the system with the wheel in the air, the controller will do a autodetection procedure and the motor specific angle is printed via UART. Copy this value to the configurator/config.h, then you can set the firmware to the right display type.
 
 
 
