@@ -15,7 +15,7 @@ Displays, that are using the Kunteng protocol. Here some more settings can be do
 ### EBiCS-Flutter
 This setting supports the EBiCS-Flutter app on android, see the EBiCS repo. The EBiCS Flutter protocol uses the ANT+LEV syntax. The autodetect routine can be started from the app.
 ### Debug
-In debug mode the controller sends UART data on the display connector. Use a UART-USB connector or a HM-05 bluetooth module for logging the output.
+In debug mode the controller sends UART data on the display connector. Use a UART-USB converter module or a HM-05 bluetooth module for logging the output.
 Set the module to 56000 BAUD  
 See the [instruction in the Kunteng wiki](https://github.com/stancecoke/BMSBattery_S_controllers_firmware/wiki/07---The-Diagnostics-Mode), it's the same procedure.  
 
