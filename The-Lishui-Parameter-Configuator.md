@@ -45,8 +45,18 @@ Regen is stopped, when the battery voltage gets too high. Be careful to set a pr
 ### Torquesensor
 if you want to use a torque sensor, connect the speed signal to the PAS wire and the torque signal to the throttle wire. In this mode, the motor power is calculated from the riders power. The assist level sets the amplification of the riders power.
 A torquesensor make a much more natural "bicycle-feeling" than the torque simulation mode. All enhanced systems like Bosch, Yamaha, Panasonic, Brose, BionX... are using torque sensors. Only very cheap "discounter-bikes" or conversion-kits are using PAS with torque simulation.  
+### Torque Signal on AD1
+Some Lishui controllers are offered in a bundle with a suitable bottom bracket torquesensor. The torque signal is connected the AD1-Pin on the PCB in this case.
 ### TS coefficient
 this value combines all calibration factors of the sensors. Just take a test ride and increase / decrease the value according to your wishes  
+## throttle settings
+### Throttle offset
+this is the ADC-value at closed throttle. Print out adcData[1] in debug mode, to see the value. Set Throttle offset to a little higher value to prevent the motor starting, if the value drifts a little with time or temperature. Read adcData[6] for the torque signal on AD1.
+### Throttle max
+this is the ADC-value at full throttle. Set a little lower than the printed value to get the full current.
+
+to be continued
+ 
 
 lines, that are not described here don't have to be adjusted
 
