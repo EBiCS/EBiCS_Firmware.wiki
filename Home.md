@@ -38,8 +38,9 @@ In eclipse, you have to adjust the reset setting:
 
 ### Main parameter to be adjusted to your individual motor
 
-Essential for motors with hallsensors is the setting of SPEC_ANGLE. If you set the Display-Type to "DISPLAY_TYPE_DEBUG" the controller runs a diagnostics procedere to determine the angle at startup. The value is printed via UART@56000BAUD. Make sure, that the wheel can turn free without load during the autodetect procedere.
-
+The firmware has an "autodetect" function. This function runs the motor in open loop and sets the right specific angle in the emulated EEPROM. You can use any hallsensor- and phase combination. To start the autodetect, make sure that the wheel can turn free without load, pull the brake lever and give full throtte while starting the system for 10 seconds. The wheels starts turning slowly. After a few seconds it stops again, then the procedure is finished. If the motor runs in the wrong direction, set the "Reverse" option in the GUI.
+If you don't have a brake switch and a throttle on your system, you can start the autodetect routine by activating the autodetect and debug option in the GUI. The controller runs the autodetect at every start then. You have to run it only once, so you can disable the option again after one start.  
+  
 **Caution: all of this project is highly experimental and all you are doing is on your own risk!**
 
 https://www.youtube.com/embed/iYRHn77PX7U?wmode=opaque&start=0
