@@ -34,7 +34,7 @@ print out uint32_PAS_fraction in debug mode to find a proper value
 ### Fraction lower limit
 print out uint32_PAS_fraction in debug mode to find a proper value
 
-##Voltage settings
+## Voltage settings
 ### Voltage min
 If the battery voltage drops under this limit, the motor stops working. ADC value, use the calibration value in the Advanced Settings tab for calculation the ADC value from the volts.
 
