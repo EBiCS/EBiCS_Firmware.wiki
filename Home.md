@@ -20,7 +20,7 @@ Welcome to the LishuiFOC wiki!
 
 7. Doubleclick on JavaConfigurator.jar to open the configuration tool.
 
-![Screenshot GUI](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?cache=&w=900&h=462&tok=656df0&media=elektrotechnik:screenshotgui.png)
+![Screenshot GUI](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?cache=&media=elektrotechnik:guibasicsettings.png)
 
 8. click on "unlock controller" once, to disable the read/write protection. Caution, the original firmware is deleted and can't be undone!
 
