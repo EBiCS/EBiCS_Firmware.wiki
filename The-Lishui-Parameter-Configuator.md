@@ -4,9 +4,9 @@
 
 ## Display settings
 Several Display types are supported.
-* J-LCD
+# J-LCD
 Displays, that are using the Kingmeter J-LCD protocol
-* KM5S
+# KM5S
 Displays, that are using the Kingmeter KM5S protocol
 
 lines, that are not described here don't have to be adjusted
