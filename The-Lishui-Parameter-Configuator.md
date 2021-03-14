@@ -22,16 +22,16 @@ See the [instruction in the Kunteng wiki](https://github.com/stancecoke/BMSBatte
 ## PAS settings
 The controller works in "torque simulation" mode, if the option "Torquesensor" is not activated. This chart shows the working principle:
 ![torque simulation](https://www.pedelecforum.de/forum/proxy.php?image=https%3A%2F%2Fendless-sphere.com%2Fforums%2Fdownload%2Ffile.php%3Fid%3D221915&hash=464eb26797863b8359e5805f967a6baf)
-# Timeout
+### Timeout
 time until the motor stops, if no PAS pulse is detected. 8000 = 1s
-# Ramp end
+### Ramp end
 the motor power increases with the crank speed in PAS mode. Ramp end defines the cadence where the battery current is reached, that is set for the chosen assist level.
-# Direction Detection enabled
+### Direction Detection enabled
 This enables the direction detection for simple PAS models, that are carrying the the direction information in the duty cycle of the PAS signal, middle row of the picture.
 ![PAS signals](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?cache=&w=844&h=383&tok=096f5f&media=tipps:pas-signale.jpg)
-# Fraction upper limit
+### Fraction upper limit
 print out uint32_PAS_fraction in debug mode to find a proper value
-# Fraction lower limit
+### Fraction lower limit
 print out uint32_PAS_fraction in debug mode to find a proper value
 lines, that are not described here don't have to be adjusted
 
