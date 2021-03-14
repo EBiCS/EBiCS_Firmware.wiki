@@ -20,7 +20,7 @@ Set the module to 56000 BAUD
 See the [instruction in the Kunteng wiki](https://github.com/stancecoke/BMSBattery_S_controllers_firmware/wiki/07---The-Diagnostics-Mode), it's the same procedure.  
 
 ## PAS settings
-The controller works in "torque simulation" mode, if the option "Torquesensor" is not activated. This chart shows the working principle:
+The controller works in "torque simulation" mode, if the option "Torquesensor" is not activated. This chart shows the working principle:  
 ![torque simulation](https://www.pedelecforum.de/forum/proxy.php?image=https%3A%2F%2Fendless-sphere.com%2Fforums%2Fdownload%2Ffile.php%3Fid%3D221915&hash=464eb26797863b8359e5805f967a6baf)
 ### Timeout
 time until the motor stops, if no PAS pulse is detected. 8000 = 1s
