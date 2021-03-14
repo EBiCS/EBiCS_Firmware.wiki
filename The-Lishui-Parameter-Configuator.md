@@ -15,7 +15,7 @@ Displays, that are using the Kunteng protocol. Here some more settings can be do
 ### EBiCS-Flutter
 This setting supports the EBiCS-Flutter app on android, see the EBiCS repo. The EBiCS Flutter protocol uses the ANT+LEV syntax. The autodetect routine can be started from the app.
 ### Debug
-In debug mode the controller sends UART data on the display connector. Use a UART-USB connector or a HM-05 bluethoot module for logging the output.
+In debug mode the controller sends UART data on the display connector. Use a UART-USB connector or a HM-05 bluetooth module for logging the output.
 Set the module to 56000 BAUD  
 See the [instruction in the Kunteng wiki](https://github.com/stancecoke/BMSBattery_S_controllers_firmware/wiki/07---The-Diagnostics-Mode), it's the same procedure.  
 
@@ -33,6 +33,21 @@ This enables the direction detection for simple PAS models, that are carrying th
 print out uint32_PAS_fraction in debug mode to find a proper value
 ### Fraction lower limit
 print out uint32_PAS_fraction in debug mode to find a proper value
+
+##Voltage settings
+### Voltage min
+If the battery voltage drops under this limit, the motor stops working. ADC value, use the calibration value in the Advanced Settings tab for calculation the ADC value from the volts.
+
+###Voltage max
+Regen is stopped, when the battery voltage gets too high. Be careful to set a proper value, if you are using regen! If the BMS of the battery suddenly cuts the battery from the controller due to overvoltage, you will get magic smoke from the controller!!!
+
+##Ride Mode
+###Torquesensor
+if you want to use a torque sensor, connect the speed signal to the PAS wire and the torque signal to the throttle wire. In this mode, the motor power is calculated from the riders power. The assist level sets the amplification of the riders power.
+A torquesensor make a much more natural "bicycle-feeling" than the torque simulation mode. All enhanced systems like Bosch, Yamaha, Panasonic, Brose, BionX... are using torque sensors. Only very cheap "discounter-bikes" or conversion-kits are using PAS with torque simulation.  
+### TS coefficient
+this value combines all calibration factors of the sensors. Just take a test ride and increase / decrease the value according to your wishes  
+
 lines, that are not described here don't have to be adjusted
 
 **#define DISPLAY_TYPE DISPLAY_TYPE_KINGMETER_901U** //copy the right display type here.
