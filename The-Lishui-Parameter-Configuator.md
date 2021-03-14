@@ -1,12 +1,12 @@
 ![Basic Settings](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?cache=&media=elektrotechnik:guibasicsettings.png)
 
-### Basic Settings
+# Basic Settings
 
 ## Display settings
 Several Display types are supported.
-# J-LCD
+### J-LCD
 Displays, that are using the Kingmeter J-LCD protocol
-# KM5S
+### KM5S
 Displays, that are using the Kingmeter KM5S protocol
 
 lines, that are not described here don't have to be adjusted
