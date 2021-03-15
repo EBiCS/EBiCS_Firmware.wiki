@@ -109,7 +109,7 @@ defines the proportional right shift factor.
 ### PLL i-factor
 defines the integral right shift factor.
 ### speedshift
-if the motor runs properly at low speeds but looses syncronity at higher speed, the speedshift factor reduces the shiftfactors with the speed. Keep it at zero, if it not necessary.
+if the motor runs properly at low speeds but looses syncronity at higher speed, the speedshift factor reduces the shiftfactors with the speed. Keep it at zero, if the motor runs well with zero setting.
 ### throttle controls speed
 normally the throttle controls the motor current in this firmware. You can switch to speed control, this option is not well tested and not recommented.
 ### speed p-factor
@@ -121,7 +121,7 @@ connect a throttle to pin AD2 on the PCB, the regen motor current is set by the 
 ### enable fast loop log
 debug function for datalogging with pwm frequency. Assign interested paramters to variables temp1 to temp6. A PAS pulse triggers the printout of the values
 ### disable dynamic ADC
-disable the dynamic adaption of the ADC trigger for debugging. Be carful, ADC readings of phase current are not correct at high duty cycles in this case. This can cause burned mosfets!!!
+disable the dynamic adaption of the ADC trigger for debugging. Be careful, ADC readings of phase current are not correct at high duty cycles in this case. This can cause burned mosfets!!!
 ### use external speedsensor for speed limit
 this option should be used for motors with freewheel to avoid the motor oszillating if you ride faster than the speedlimit.
 ### speedfilter
