@@ -44,9 +44,9 @@ Regen is stopped, when the battery voltage gets too high. Be careful to set a pr
 ## Ride Mode
 ### Torquesensor
 if you want to use a torque sensor, connect the speed signal to the PAS wire and the torque signal to the throttle wire. In this mode, the motor power is calculated from the riders power. The assist level sets the amplification of the riders power.
-A torquesensor make a much more natural "bicycle-feeling" than the torque simulation mode. All enhanced systems like Bosch, Yamaha, Panasonic, Brose, BionX... are using torque sensors. Only very cheap "discounter-bikes" or conversion-kits are using PAS with torque simulation.  
+A torquesensor makes a much more natural "bicycle-feeling" than the torque simulation mode. All enhanced systems like Bosch, Yamaha, Panasonic, Brose, BionX... are using torque sensors. Only very cheap "discounter-bikes" or conversion-kits are using PAS with torque simulation.  
 ### Torque Signal on AD1
-Some Lishui controllers are offered in a bundle with a suitable bottom bracket torquesensor. The torque signal is connected the AD1-Pin on the PCB in this case.
+Some Lishui controllers are offered in a bundle with a suitable bottom bracket torquesensor. The torque signal is connected to the AD1-Pin on the PCB in this case.
 ### TS coefficient
 this value combines all calibration factors of the sensors. Just take a test ride and increase / decrease the value according to your wishes  
 ## throttle settings
@@ -54,8 +54,42 @@ this value combines all calibration factors of the sensors. Just take a test rid
 this is the ADC-value at closed throttle. Print out adcData[1] in debug mode, to see the value. Set Throttle offset to a little higher value to prevent the motor starting, if the value drifts a little with time or temperature. Read adcData[6] for the torque signal on AD1.
 ### Throttle max
 this is the ADC-value at full throttle. Set a little lower than the printed value to get the full current.
+### Motor direction Reverse
+Enable this option, if the motor runs in the wrong direction after autodetect
+### Individual Profile
+The assist level is scaled with the speed. Same idea as the indiviual ride modes in the [Bosch Nyon](https://www.pedelec-biker.de/2015/09/bosch-nyon-individuelle-fahrmodi.html). The profile is hardcoded at the moment.
+### Throttle Override
+The throttle overrides the PAS level, if the signal is higher. Same in Torquesensor mode, if the torque signal is higher, than the power proportional setpoint, the pure torque signal is used. Works as a "startup-boost".
+### Limit Throttle to 6 kph
+Future option to make throttle legal in Europe. Not implemented yet.
+## Bike and Motor settings
+### Wheel circumference
+in mm for correct speed calculation
+### Gear Ratio
+ratio of mechanical gear * number of pole pairs (number of magnets / 2)
+### Speed Limit
+in kph
+### Pulses per revolution
+number of speed pulses per revolution, some hub motors have 6 magnets internally, some use single magnet in the spokes like a speedometer
+### Motor specific angle
+Default value, if autodetect wasn't executed yet. It's strongly recommented to run autodetct once, when setting up the system.
+### Motorcurrent max
+Maximum allowed motorcurrent as ADC value. Use the calibration value from the advanced settings tab for calculation from milliampere
+### Batterycurrent max
+Maximum battery in mA. Caution! There is no temperature protection of motor or controller! Avoid long rides at high current!!! The Lishui 6 FET controllers are rated with 7 amps continous battery current normally. Short peaks of higher current are OK of course.
+### Regencurrent
+Motor current ADC value at regen. Constant regen can be activated by the brake lever, linear regen can be used with a thumbthrottle on Pin AD2.
+### Regencurrent max
+Maximum battery current at regen in mA
+### Path to eclipse
+path to the eclipse.exe from your OpenSTM32 Workbench installation, see main wiki page
+### Path to the STM32 Utility
+self explanatory
 
-to be continued
+![Advanced Settings](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?cache=&w=900&h=547&tok=510936&media=elektrotechnik:guiadvancedsettings.png)
+
+## ADC Timing
+
  
 
 lines, that are not described here don't have to be adjusted
