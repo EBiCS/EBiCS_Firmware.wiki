@@ -81,16 +81,58 @@ Maximum battery in mA. Caution! There is no temperature protection of motor or c
 Motor current ADC value at regen. Constant regen can be activated by the brake lever, linear regen can be used with a thumbthrottle on Pin AD2.
 ### Regencurrent max
 Maximum battery current at regen in mA
+### Push assist
+Motor current ADC value for push assist function
+## Path settings
 ### Path to eclipse
 path to the eclipse.exe from your OpenSTM32 Workbench installation, see main wiki page
 ### Path to the STM32 Utility
 self explanatory
 
 ![Advanced Settings](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?cache=&w=900&h=547&tok=510936&media=elektrotechnik:guiadvancedsettings.png)
+Caution, wrong settings can destroy the controller!!!  
+Do not change values, if you are not sure what you are doing.
 
 ## ADC Timing
-
+### Trigger offset ADC
+offset for dynamic ADC trigger timing at high duty cycles.
+### Trigger default
+trigger point at low duty cycles
+### Timer period
+period defines the PWM frequency
  
+## Various settings
+### enable position PLL
+if the motor runs noisy or with vibrations, the position PLL can be activated. The PLL must be tuned with the parameters PLL p-factor, PLL i-factor and speedshift. 
+### PLL p-factor
+defines the proportional right shift factor. 
+### PLL i-factor
+defines the integral right shift factor.
+### speedshift
+if the motor runs properly at low speeds but looses syncronity at higher speed, the speedshift factor reduces the shiftfactors with the speed. Keep it at zero, if it not necessary.
+### throttle controls speed
+normally the throttle controls the motor current in this firmware. You can switch to speed control, this option is not well tested and not recommented.
+### speed p-factor
+proportional gain for speed control
+### speed i-factor
+integral gain for speed control
+### linear regen on AD2
+connect a throttle to pin AD2 on the PCB, the regen motor current is set by the throttle.
+### enable fast loop log
+debug function for datalogging with pwm frequency. Assign interested paramters to variables temp1 to temp6. A PAS pulse triggers the printout of the values
+### disable dynamic ADC
+disable the dynamic adaption of the ADC trigger for debugging. Be carful, ADC readings of phase current are not correct at high duty cycles in this case. This can cause burned mosfets!!!
+### use external speedsensor for speed limit
+this option should be used for motors with freewheel to avoid the motor oszillating if you ride faster than the speedlimit.
+### speedfilter
+number of measured speed values for filtering the speed signal
+### 6-step-threshold
+time between two hallsensor interrupts. Defines the speed, where the commutation switches from 6 step to FOC 
+### enable autodetect in debug mode
+if you choose debug as display type and enable autodetect, the autodetect routine is run every time you switch on the system. 
+Starting the autodetect by brakelever + throttle is possible also, see main wiki page
+
+to be continued
 
 lines, that are not described here don't have to be adjusted
 
