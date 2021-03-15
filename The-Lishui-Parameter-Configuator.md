@@ -57,7 +57,8 @@ this is the ADC-value at full throttle. Set a little lower than the printed valu
 ### Motor direction Reverse
 Enable this option, if the motor runs in the wrong direction after autodetect
 ### Individual Profile
-The assist level is scaled with the speed. Same idea as the indiviual ride modes in the [Bosch Nyon](https://www.pedelec-biker.de/2015/09/bosch-nyon-individuelle-fahrmodi.html). The profile is hardcoded at the moment.
+The assist level is scaled with the speed. Same idea as the indiviual ride modes in the [Bosch Nyon](https://www.pedelec-biker.de/2015/09/bosch-nyon-individuelle-fahrmodi.html). The profile is hardcoded at the moment.  
+![individual mode](https://www.pedelecforum.de/forum/proxy.php?image=https%3A%2F%2F2.bp.blogspot.com%2F-2Go7sUV4TM0%2FVfNOVOjB0QI%2FAAAAAAADGb8%2FNlziXECYZIs%2Fs320%2FScreenshot_2015-09-11-23-43-55.png&hash=90e819da5b4493e88da89ea363ae269b)
 ### Throttle Override
 The throttle overrides the PAS level, if the signal is higher. Same in Torquesensor mode, if the torque signal is higher, than the power proportional setpoint, the pure torque signal is used. Works as a "startup-boost".
 ### Limit Throttle to 6 kph
