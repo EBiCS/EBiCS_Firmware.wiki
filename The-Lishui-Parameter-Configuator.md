@@ -133,6 +133,30 @@ time between two hallsensor interrupts. Defines the speed, where the commutation
 if you choose debug as display type and enable autodetect, the autodetect routine is run every time you switch on the system. 
 Starting the autodetect by brakelever + throttle is possible also, see main wiki page
 
+## PI control settings
+the motor current iq and id (for more information see the links in the readme of the repo!)are controlled by a PI control.
+There is several literature about how to tune a PID control.  
+[Example](https://arduinoplusplus.wordpress.com/2017/06/21/pid-control-experiment-tuning-the-controller/)
+### Iq p-factor
+gain for the proportional part
+### Iq i-factor
+gain for the integral part
+### Id p-factor
+gain for the proportional part
+### Id i-factor
+gain for the integral part
+
+## Sensorless settings
+the sensorless settings are not relvevant in the master branch, they are only used in the "sensorless VESC" branch.
+All parameters are not in physical units, but in scaled integer values due to the missing FPU in the STM32F103
+
+## Calibration
+### Battery voltage
+calibration factor to get the battery voltage in mV from the ADC value
+### FOC Voltage
+scaled calibration value for sensorless control, not used in the master branch
+### FOC Current
+
 to be continued
 
 lines, that are not described here don't have to be adjusted
