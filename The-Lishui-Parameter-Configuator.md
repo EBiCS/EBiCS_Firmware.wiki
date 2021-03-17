@@ -156,6 +156,10 @@ calibration factor to get the battery voltage in mV from the ADC value
 ### FOC Voltage
 scaled calibration value for sensorless control, not used in the master branch
 ### FOC Current
+scaled calibration value for sensorless control, for calculation of ADC values use: Current(mA) = ADC value * FOC Current>>8
+## Battery settings
+### Bar x
+for Bar graph for battery SOC in Kunteng display. Value in voltage (mV)
 
 to be continued
 
