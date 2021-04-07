@@ -90,10 +90,11 @@ path to the eclipse.exe from your OpenSTM32 Workbench installation, see main wik
 ### Path to the STM32 Utility
 self explanatory
 
-![Advanced Settings](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?cache=&w=900&h=547&tok=510936&media=elektrotechnik:guiadvancedsettings.png)
-Caution, wrong settings can destroy the controller!!!  
-Do not change values, if you are not sure what you are doing.
 
+![Advanced Settings](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?cache=&w=900&h=547&tok=510936&media=elektrotechnik:guiadvancedsettings.png)  
+# Advanced Settings
+<span style="color:red">Caution, wrong settings can destroy the controller!!!  
+Do not change values, if you are not sure what you are doing.</span>
 ## ADC Timing
 ### Trigger offset ADC
 offset for dynamic ADC trigger timing at high duty cycles.
