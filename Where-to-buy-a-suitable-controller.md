@@ -4,5 +4,6 @@
 
 [6 FET Hailong-case](https://www.ebike-solutions.com/de/shop/pedelec-e-bike-teile/controller/ebs-controller-36v-15a-fuer-17-25ah-akku-in-purepower-v3-akkuhalterung.html)  
 
-BOM and Gerber-files for self made EBiCS compatible controller of @slipy:
+Self made EBiCS compatible controller of @slipy:  
+[Discussion @ES](https://endless-sphere.com/forums/viewtopic.php?f=30&t=109578)  
 [BOM + Gerber](https://drive.google.com/file/d/10szukm4fZVd5b291nL5WrsW4DPxwZVVs/view?usp=sharing)
