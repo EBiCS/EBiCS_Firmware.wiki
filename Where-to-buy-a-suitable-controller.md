@@ -2,4 +2,4 @@
 
 [12 FET aluminium case](https://www.ebike-solutions.com/de/shop/pedelec-e-bike-teile/controller/ebs-controller-36v-15a.html)
 
-[6 FET Hailong-Case](https://www.ebike-solutions.com/de/shop/pedelec-e-bike-teile/controller/ebs-controller-36v-15a-fuer-17-25ah-akku-in-purepower-v3-akkuhalterung.html)
+[6 FET Hailong-case](https://www.ebike-solutions.com/de/shop/pedelec-e-bike-teile/controller/ebs-controller-36v-15a-fuer-17-25ah-akku-in-purepower-v3-akkuhalterung.html)
