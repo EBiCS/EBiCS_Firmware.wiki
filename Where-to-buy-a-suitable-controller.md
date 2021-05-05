@@ -1,4 +1,6 @@
-[6 FET aluminium case from Aliexpress](https://www.aliexpress.com/item/4000038619326.html?spm=a2g0o.detail.1000023.1.7d1f7c51x3UBqz)
+[6 FET aluminium case from Aliexpress](https://www.aliexpress.com/item/4000038619326.html?spm=a2g0o.detail.1000023.1.7d1f7c51x3UBqz)  
+
+[6 FET aluminium case as NCM sparepart](https://www.elektro2rad.de/controller-ct4-36v-fuer-ncm-paris-london-munich.html)
 
 [12 FET aluminium case](https://www.ebike-solutions.com/de/shop/pedelec-e-bike-teile/controller/ebs-controller-36v-15a.html)
 
