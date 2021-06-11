@@ -17,4 +17,4 @@
 
 Self made EBiCS compatible controller of @slipy:  
 [Discussion @ES](https://endless-sphere.com/forums/viewtopic.php?f=30&t=109578)  
-[BOM + Gerber](https://drive.google.com/file/d/10szukm4fZVd5b291nL5WrsW4DPxwZVVs/view?usp=sharing)
+[BOM + Gerber](https://github.com/EBiCS/EBiCS_Hailong)
