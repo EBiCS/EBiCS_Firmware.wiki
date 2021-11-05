@@ -18,6 +18,8 @@ Welcome to the LishuiFOC wiki!
 
 6. Download the [repo from github](https://github.com/stancecoke/LishuiFOC/archive/master.zip) and extract it. 
 
+6a. Download and install the [ST-Link Utility](https://www.st.com/en/development-tools/stsw-link004.html)
+
 7. Doubleclick on JavaConfigurator.jar to open the configuration tool.
 
 ![Screenshot GUI](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?cache=&media=elektrotechnik:guibasicsettings.png)
