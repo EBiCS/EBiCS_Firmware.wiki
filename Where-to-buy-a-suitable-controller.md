@@ -15,6 +15,6 @@
 
 
 
-Self made EBiCS compatible controller of @slipy:  
+Self made EBiCS compatible controller of [arozhkov2001](https://www.pedelecforum.de/forum/index.php?members/arozhkov2001.77008/):  
 [Discussion @ES](https://endless-sphere.com/forums/viewtopic.php?f=30&t=109578)  
 [BOM + Gerber](https://github.com/EBiCS/EBiCS_Hailong)
