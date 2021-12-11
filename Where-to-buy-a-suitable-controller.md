@@ -1,5 +1,7 @@
 [6 FET aluminium case from Aliexpress](https://www.aliexpress.com/item/4000038619326.html)  
 
+[12 FET New Generation aluminuim case from Aliexpress](https://www.aliexpress.com/item/1005002711701202.html?)  
+
 [6 FET aluminium case as NCM spare part](https://www.elektro2rad.de/controller-ct4-36v-fuer-ncm-paris-london-munich.html)  
 
 [6 FET battery case integrated as NCM spare part](https://www.leoncycle.com.au/~813)
