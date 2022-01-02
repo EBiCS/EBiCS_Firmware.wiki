@@ -18,15 +18,15 @@ Welcome to the LishuiFOC wiki!
 
 6. Download the [repo from github](https://github.com/stancecoke/LishuiFOC/archive/master.zip) and extract it. 
 
-6.a Download and install the [ST-Link Utility](https://www.st.com/en/development-tools/stsw-link004.html) Caution, there is an issue with some contributions of the [utility](https://community.st.com/s/question/0D53W00000Koh4BSAR/stlink-utility-upgrade-cannot-start-mfc140dll-not-found).
+7. Download and install the [ST-Link Utility](https://www.st.com/en/development-tools/stsw-link004.html) Caution, there is an issue with some contributions of the [utility](https://community.st.com/s/question/0D53W00000Koh4BSAR/stlink-utility-upgrade-cannot-start-mfc140dll-not-found).
 
-7. Doubleclick on JavaConfigurator.jar to open the configuration tool.
+8. Doubleclick on JavaConfigurator.jar to open the configuration tool.
 
 ![Screenshot GUI](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?cache=&media=elektrotechnik:guibasicsettings.png)
 
-8. click on "unlock controller" once, to disable the read/write protection. Caution, the original firmware is deleted and can't be undone!
+9. click on "unlock controller" once, to disable the read/write protection. Caution, the original firmware is deleted and can't be undone!
 
-9. Adjust your settings for the parameters, then click on "compile & flash". Don't touch the parameters in the "advanced" tab, if you don't know what you are doing!
+10. Adjust your settings for the parameters, then click on "compile & flash". Don't touch the parameters in the "advanced" tab, if you don't know what you are doing!
 
 
 ### If you want to add new features to the firmware open the project in Eclipse:
