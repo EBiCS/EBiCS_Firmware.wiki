@@ -18,7 +18,7 @@ Welcome to the LishuiFOC wiki!
 
 6. Download the [repo from github](https://github.com/stancecoke/LishuiFOC/archive/master.zip) and extract it. 
 
-6a. Download and install the [ST-Link Utility](https://www.st.com/en/development-tools/stsw-link004.html) Caution, there is an issue with some contributions of the [utility](https://community.st.com/s/question/0D53W00000Koh4BSAR/stlink-utility-upgrade-cannot-start-mfc140dll-not-found).
+6.a Download and install the [ST-Link Utility](https://www.st.com/en/development-tools/stsw-link004.html) Caution, there is an issue with some contributions of the [utility](https://community.st.com/s/question/0D53W00000Koh4BSAR/stlink-utility-upgrade-cannot-start-mfc140dll-not-found).
 
 7. Doubleclick on JavaConfigurator.jar to open the configuration tool.
 
