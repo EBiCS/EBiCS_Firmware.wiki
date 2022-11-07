@@ -24,9 +24,11 @@ Welcome to the LishuiFOC wiki!
 
 ![Screenshot GUI](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?cache=&media=elektrotechnik:guibasicsettings.png)
 
-9. click on "unlock controller" once, to disable the read/write protection. Caution, the original firmware is deleted and can't be undone!
+9. Power the controller with appropriate external power supply. Turn on the controller using controller display.
 
-10. Adjust your settings for the parameters, then click on "compile & flash". Don't touch the parameters in the "advanced" tab, if you don't know what you are doing!
+10. click on "unlock controller" once, to disable the read/write protection. Caution, the original firmware is deleted and can't be undone!
+
+11. Adjust your settings for the parameters, then click on "compile & flash". Don't touch the parameters in the "advanced" tab, if you don't know what you are doing!
 
 
 ### If you want to add new features to the firmware open the project in Eclipse:
