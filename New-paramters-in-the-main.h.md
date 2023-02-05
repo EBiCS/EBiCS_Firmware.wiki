@@ -5,7 +5,7 @@ Some hubmotors have internal NTC sensor to avoid overheating the motor coils. Th
 
 if you have no NTC sensor connected, set the value to zero.  
 
-### NCTE bottom bracked torque sensor
+### NCTE bottom bracket torque sensor
 uncomment this line, if you want to use the NCTE sensor. You have to set the idle ADC-value for THROTTLE_OFFSET in the config.h and the ADC-value at maximum load for THROTTLE_MAX. Be aware, THROTTLE_OFFSET will be a bigger value than THROTTLE_MAX for the NCTE. Strange, but correct ;-)  
 #define NCTE
 
