@@ -18,7 +18,7 @@ This parameter switches off regen, if the battery is already fully charged, to p
 #define BATTERYVOLTAGE_MAX 53000  
 
 ### calibration value for the internal processor temperature
-we added the internal processor temperature reading to ramp down the motor power, if the controller gets too hot. As the calibration varies a lot from processor to processor, you can define the ADC reading at 25°C here. Alternativly, you can set the maximum current on a Display with KM5s protocol to 21.5 amps once. This will trigger an ADC reading and the calibration value will be stored in the emulated EEPROM. I this case, the value from the main.h will be ignored.  
+we added the internal processor temperature reading to ramp down the motor power, if the controller gets too hot. As the calibration varies a lot from processor to processor, you can define the ADC reading at 25°C here. Alternativly, you can set the maximum current on a Display with KM5s protocol to 20.5 amps once. This will trigger an ADC reading and the calibration value will be stored in the emulated EEPROM. I this case, the value from the main.h will be ignored.  
 
 ### Use fix angles, rotation direction and KV constant instead of values from the autodetect routine.  
 If you flash a new controller, you will need to run the autodetect routine once, to get the right angles, direction and KV constant.
