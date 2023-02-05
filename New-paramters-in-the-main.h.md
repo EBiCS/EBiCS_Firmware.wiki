@@ -1,6 +1,6 @@
 As I'm too lazy to update the java tool, I added some parameters to the main.h for setting up some new features.  
 ### external NTC temperature sensor 
-Some hubmotors have internal NTC sensor to avoid overheating the motor coils. This feature needs a pull up resistor on the ADC pin. The value of the pull up resistor has do be defined in Ohm. For a 10k resistor set:  
+Some hubmotors have internal NTC sensor to avoid overheating the motor coils. This feature needs a pull up resistor on the ADC pin. The value of the pull up resistor has to be defined in Ohm. For a 10k resistor set:  
 #define R_TEMP_PULLUP 10000
 
 if you have no NTC sensor connected, set the value to zero.  
@@ -18,7 +18,7 @@ This parameter switches off regen, if the battery is already fully charged, to p
 #define BATTERYVOLTAGE_MAX 53000  
 
 ### calibration value for the internal processor temperature
-we added the internal processor temperature reading to ramp down the motor power, if the controller gets too hot. As the calibration varies a lot from processor to processor, you can define the ADC reading at 25°C here. Alternativly, you can set the maximum current on a Display with KM5s protocol to 20.5 amps once. This will trigger an ADC reading and the calibration value will be stored in the emulated EEPROM. I this case, the value from the main.h will be ignored.  
+we added the internal processor temperature reading to ramp down the motor power, if the controller gets too hot. As the calibration varies a lot from processor to processor, you can define the ADC reading at 25°C here. Alternativly, you can set the maximum current on a Display with KM5s protocol to 20.5 amps once. This will trigger an ADC reading and the calibration value will be stored in the emulated EEPROM. In this case, the value from the main.h will be ignored.  
 
 ### Use fix angles, rotation direction and KV constant instead of values from the autodetect routine.  
 If you flash a new controller, you will need to run the autodetect routine once, to get the right angles, direction and KV constant.
