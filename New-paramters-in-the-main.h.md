@@ -10,7 +10,7 @@ uncomment this line, if you want to use the NCTE sensor. You have to set the idl
 #define NCTE
 
 ### Flag for legal operation
-if you uncomment this line, the speed limit defined in the config.h is active and the throttle will only work up to 6kph without pedaling. With pedaling, the throttle will work up to the defined speed limit.
+if you uncomment this line, the speed limit defined in the config.h is active and the throttle will only work up to 6kph without pedaling. With pedaling, the throttle will work up to the defined speed limit.  
 #define LEGALFLAG
 
 ### maximum battery voltage  
