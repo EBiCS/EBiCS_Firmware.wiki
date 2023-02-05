@@ -22,6 +22,6 @@ we added the internal processor temperature reading to ramp down the motor power
 
 ### Use fix angles, rotation direction and KV constant instead of values from the autodetect routine.  
 If you flash a new controller, you will need to run the autodetect routine once, to get the right angles, direction and KV constant.
-If you want to flash several systems with the identical setup, you can define the values found in the autodetect routine in the main.h and set   
+If you want to flash several systems with the identical setup, you can define the values found in the autodetect routine in the main.h and then set   
 #define USE_FIX_POSITIONS 1  
 The controller will work immediatly after flashing, without the need to run the autodetect routine.
