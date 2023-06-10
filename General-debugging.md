@@ -2,7 +2,8 @@ If you can't get your system running, please flash the controller with display t
 Common fault: the throttle offset value is too low, the controller hangs in the while loop at start up: while(adcData[1]>THROTTLE_OFFSET) (recently line 544 of the main.c)
 
 To get basic information about relevant paramaters edit line 1045 (recently) to:  
-_sprintf_(buffer, "%d, %d, %d, %d, %d, %d, %d, %d, %d\r\n", adcData[1],adcData[6], uint32_torque_cumulated>>5, MS.i_q_setpoint, uint32_PAS, int32_temp_current_target , MS.i_d,MS.i_q, SystemState);_  
+
+sprintf_(buffer, "%d, %d, %d, %d, %d, %d, %d, %d, %d\r\n", adcData[1],adcData[6], uint32_torque_cumulated>>5, MS.i_q_setpoint, uint32_PAS, int32__temp_current_target , MS.i_d,MS.i_q, SystemState);
 
 adcData[1]: ADC raw data of the throttle input  
 adcData[6]: ADC raw data of the AI1 input, may be used as torque signal input  
