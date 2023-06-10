@@ -1,4 +1,4 @@
-If you can't get your system running please flash the controller with displaytype "Debug" setting and look at the UART data, the controller is sending @56000 BAUD.
+If you can't get your system running please flash the controller with display type "Debug" setting and look at the UART data, the controller is sending @56000 BAUD.
 Common fault: the throttle offset value is too low, the controller hangs in the while loop at start up: while(adcData[1]>THROTTLE_OFFSET) (recently line 544 of the main.c)
 
 To get basic information about relevant paramaters edit line 1045 (recently) to:  
