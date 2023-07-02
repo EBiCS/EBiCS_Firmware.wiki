@@ -2,7 +2,7 @@ Welcome to the LishuiFOC wiki!
 
 ### Necessary steps to flash the firmware to your controller.
 
-1. Make sure, that your controller uses the STM32FEB KC6T6 processor
+1. Make sure, that your controller uses the STM32FEB or STM32F103 or any compatible clone processor
 
 2. Make sure, the you can find the three shunts, three halfbridge-drivers and the OP on the PCB. Your PCB can look completely different, it's only important, that you can find the components.
 
