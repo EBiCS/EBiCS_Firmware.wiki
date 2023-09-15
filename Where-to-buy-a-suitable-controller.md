@@ -1,6 +1,6 @@
 [6 FET aluminium case from Aliexpress](https://www.aliexpress.com/item/4000038619326.html)  
 
-[12 FET New Generation aluminium case from Aliexpress](https://www.aliexpress.com/item/1005002711701202.html?)  (not flashable based on reviews unless [maybe through display connector](https://endless-sphere.com/sphere/threads/lishui-open-source-firmware-project-kingmeter-5s.106862/post-1566698))
+[12 FET New Generation aluminium case from Aliexpress](https://www.aliexpress.com/item/1005002711701202.html?)  (now potted based on a review but see [[1]](https://endless-sphere.com/sphere/threads/lishui-open-source-firmware-project-kingmeter-5s.106862/post-1770466))
 
 [6 FET aluminium case as NCM spare part](https://www.elektro2rad.de/controller-ct4-36v-fuer-ncm-paris-london-munich.html)  
 
