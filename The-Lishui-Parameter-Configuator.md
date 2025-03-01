@@ -8,8 +8,10 @@ Several Display types are supported basically. For most displays only speed and 
 Displays, that are using the Kingmeter J-LCD protocol
 ### KM5S
 Displays, that are using the Kingmeter KM5S protocol, the KM5S protocol uses an encrypted handshake on some OEM versions, so in some cases the lookup table has to be adapted to the certain display.
-### Bafang
-Displays, that are using the Bafang protocol
+### Bafang LCD
+Displays, that are using the Bafang protocol. Use this for LCD screens and older TFT displays.
+### Bafang TFT
+Displays, that are using the Bafang protocol. Use this for the newer TFT screens, if this does not work fallback to Bafang LCD.
 ### Kunteng
 Displays, that are using the Kunteng protocol. Here some more settings can be done in the display, they are stored in the controllers emulated EEPROM.
 ### EBiCS-Flutter
