@@ -38,7 +38,7 @@ print out uint32_PAS_fraction in debug mode to find a proper value
 
 ## Voltage settings
 ### Voltage min
-If the battery voltage drops under this limit, the motor stops working. ADC value, use the calibration value in the Advanced Settings tab for calculation the ADC value from the volts.
+If the battery voltage drops under this limit, the motor stops working. Defined in mA.
 
 ### Voltage max
 Regen is stopped, when the battery voltage gets too high. Be careful to set a proper value, if you are using regen! If the BMS of the battery suddenly cuts the battery from the controller due to overvoltage, you will get magic smoke from the controller!!!
@@ -77,11 +77,11 @@ number of speed pulses per revolution, some hub motors have 6 magnets internally
 ### Motor specific angle
 Default value, if autodetect wasn't executed yet. It's strongly recommented to run autodetct once, when setting up the system.
 ### Motorcurrent max
-Maximum allowed motorcurrent as ADC value. Use the calibration value from the advanced settings tab for calculation from milliampere
+Maximum allowed motorcurrent in mA.
 ### Batterycurrent max
 Maximum battery in mA. Caution! There is no temperature protection of motor or controller! Avoid long rides at high current!!! The Lishui 6 FET controllers are rated with 7 amps continous battery current normally. Short peaks of higher current are OK of course.
 ### Regencurrent
-Motor current ADC value at regen. Constant regen can be activated by the brake lever, linear regen can be used with a thumbthrottle on Pin AD2.
+Motor current in mA at regen. Constant regen can be activated by the brake lever, linear regen can be used with a thumbthrottle on Pin AD2.
 ### Regencurrent max
 Maximum battery current at regen in mA
 ### Push assist
