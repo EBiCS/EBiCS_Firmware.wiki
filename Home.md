@@ -6,11 +6,11 @@ Welcome to the LishuiFOC wiki!
 
 2. Make sure, the you can find the three shunts, three halfbridge-drivers and the OP on the PCB. Your PCB can look completely different, it's only important, that you can find the components.
 
-![Photo of PCB](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?w=600&tok=63eacb&media=elektrotechnik:ncm_mit_beschriftung.png/)
+![Photo of PCB](https://github.com/EBiCS/EBiCS_Firmware/blob/master/Documentation/ncm_mit_beschriftung.png)
 3. Wire the STLink-V2 to the white connector, or directly to the PCB.
 
-![STLink-V2](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?w=600&tok=250f1b&media=elektrotechnik:bild_stlink-verbindung.jpg/)
-![white connector](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?w=600&tok=52e1d0&media=elektrotechnik:bild_programmier-anschluss.jpg)
+![STLink-V2](https://github.com/EBiCS/EBiCS_Firmware/blob/master/Documentation/bild_stlink-verbindung.jpg)
+![white connector](https://github.com/EBiCS/EBiCS_Firmware/blob/master/Documentation/bild_programmier-anschluss.jpg)
 
 4. Download and install the [Java Runtime Environment](https://www.java.com/de/download/manual.jsp) (if not already installed)
 
@@ -22,7 +22,7 @@ Welcome to the LishuiFOC wiki!
 
 8. Doubleclick on JavaConfigurator.jar to open the configuration tool.
 
-![Screenshot GUI](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?cache=&media=elektrotechnik:guibasicsettings.png)
+![Screenshot GUI](https://github.com/EBiCS/EBiCS_Firmware/blob/master/Documentation/guibasicsettings.png)
 
 9. Power the controller with appropriate external power supply. Turn on the controller using controller display.
 
@@ -36,7 +36,7 @@ Welcome to the LishuiFOC wiki!
 1. Import the repo in Eclipse by file --> import --> git --> Projects from git --> clone URL. Copy the adress _https://github.com/stancecoke/LishuiFOC_ to the dialog window and choose an empty folder.
 In eclipse, you have to adjust the reset setting:
 
-![Screenshot eclipse debugger setting](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?w=800&tok=53d330&media=elektrotechnik:software_system_reset.png)
+![Screenshot eclipse debugger setting](https://github.com/EBiCS/EBiCS_Firmware/blob/master/Documentation/software_system_reset.png)
 
 2. You have to disable the write protection of the controller once, this will delete the original firmware and can't be undone. You can use the [ST-Link utility](https://www.st.com/en/development-tools/stsw-link004.html), see [figure 19 of the manual](https://www.st.com/content/ccc/resource/technical/document/user_manual/e6/10/d8/80/d6/1d/4a/f2/CD00262073.pdf/files/CD00262073.pdf/jcr:content/translations/en.CD00262073.pdf)
 
