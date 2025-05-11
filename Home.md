@@ -6,11 +6,11 @@ Welcome to the LishuiFOC wiki!
 
 2. Make sure, the you can find the three shunts, three halfbridge-drivers and the OP on the PCB. Your PCB can look completely different, it's only important, that you can find the components.
 
-![Photo of PCB](https://www.pedelecforum.de/forum/index.php?attachments/upload_2019-3-14_21-16-4-png.237133/)
+![Photo of PCB](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?w=600&tok=63eacb&media=elektrotechnik:ncm_mit_beschriftung.png/)
 3. Wire the STLink-V2 to the white connector, or directly to the PCB.
 
-![STLink-V2](https://www.pedelecforum.de/forum/index.php?attachments/st-link1a-jpg.103757/)
-![white connector](https://www.pedelecforum.de/forum/index.php?attachments/st-link3-jpg.103760/)
+![STLink-V2](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?w=600&tok=250f1b&media=elektrotechnik:bild_stlink-verbindung.jpg/)
+![white connector](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?w=600&tok=52e1d0&media=elektrotechnik:bild_programmier-anschluss.jpg)
 
 4. Download and install the [Java Runtime Environment](https://www.java.com/de/download/manual.jsp) (if not already installed)
 
