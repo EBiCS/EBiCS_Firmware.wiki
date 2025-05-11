@@ -6,7 +6,7 @@ Welcome to the LishuiFOC wiki!
 
 2. Make sure, the you can find the three shunts, three halfbridge-drivers and the OP on the PCB. Your PCB can look completely different, it's only important, that you can find the components.
 
-![Photo of PCB](https://github.com/EBiCS/EBiCS_Firmware/blob/master/Documentation/ncm_mit_beschriftung.png)
+![Photo of PCB](https://github.com/EBiCS/EBiCS_Firmware/blob/master/Documentation/ncm_mit_beschriftung.png)  
 3. Wire the STLink-V2 to the white connector, or directly to the PCB.
 
 ![STLink-V2](https://github.com/EBiCS/EBiCS_Firmware/blob/master/Documentation/bild_stlink-verbindung.jpg)
