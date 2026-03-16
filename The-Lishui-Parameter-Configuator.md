@@ -38,7 +38,7 @@ print out uint32_PAS_fraction in debug mode to find a proper value
 
 ## Voltage settings
 ### Voltage min
-If the battery voltage drops under this limit, the motor stops working. Defined in mA.
+If the battery voltage drops under this limit, the motor stops working. Defined in mV.
 
 ### Voltage max
 Regen is stopped, when the battery voltage gets too high. Be careful to set a proper value, if you are using regen! If the BMS of the battery suddenly cuts the battery from the controller due to overvoltage, you will get magic smoke from the controller!!!
