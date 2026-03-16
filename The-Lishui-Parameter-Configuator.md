@@ -64,7 +64,7 @@ The assist level is scaled with the speed. Same idea as the indiviual ride modes
 ### Throttle Override
 The throttle overrides the PAS level, if the signal is higher. Same in Torquesensor mode, if the torque signal is higher, than the power proportional setpoint, the pure torque signal is used. Works as a "startup-boost".
 ### Limit Throttle to 6 kph
-Future option to make throttle legal in Europe. Not implemented yet.
+Comment in the legel_flag in the main.h
 ## Bike and Motor settings
 ### Wheel circumference
 in mm for correct speed calculation
