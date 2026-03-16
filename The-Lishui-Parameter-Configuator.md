@@ -75,7 +75,7 @@ in kph
 ### Pulses per revolution
 number of speed pulses per revolution, some hub motors have 6 magnets internally, some use single magnet in the spokes like a speedometer
 ### Motor specific angle
-Default value, if autodetect wasn't executed yet. It's strongly recommented to run autodetct once, when setting up the system.
+Is not used any more. Run autodetct once, when setting up the system.
 ### Motorcurrent max
 Maximum allowed motorcurrent in mA.
 ### Batterycurrent max
