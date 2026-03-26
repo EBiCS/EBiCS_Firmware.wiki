@@ -127,7 +127,7 @@ debug function for datalogging with pwm frequency. Assign interested paramters t
 ### disable dynamic ADC
 disable the dynamic adaption of the ADC trigger for debugging. Be careful, ADC readings of phase current are not correct at high duty cycles in this case. This can cause burned mosfets!!!
 ### use external speedsensor for speed limit
-this option should be used for motors with freewheel to avoid the motor oszillating if you ride faster than the speedlimit.
+this option should be used for motors with freewheel for having the speed shown in the display when the motor is not running and to avoid the motor oszillating if you ride faster than the speedlimit.
 ### speedfilter
 number of measured speed values for filtering the speed signal
 ### 6-step-threshold
