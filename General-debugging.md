@@ -1,5 +1,9 @@
 If you can't get your system running, please flash the controller with display type "Debug" setting and look at the UART data, the controller is sending @56000 BAUD.
-Common fault: the throttle offset value is too low, the controller hangs in the while loop at start up: while(adcData[1]>THROTTLE_OFFSET) (recently line 544 of the main.c)
+
+Connect an USB-UART converter or an UART Bluetooth module to the display connector of your controller:  
+![Wiring](https://github.com/EBiCS/EBiCS_Firmware/blob/master/Documentation/Hardware_Connection_For_Debugging.PNG.jpg) 
+
+Start a terminal program like HTERM on your PC/Mobile and connect to the controller with 56000 BAUD. Set the new line command to CR/LF.
 
 To get basic information about relevant paramaters edit line 1045 (recently) to:  
 
