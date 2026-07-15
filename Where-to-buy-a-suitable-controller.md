@@ -10,7 +10,7 @@
 
 [Sometimes cheap offers, search for the "F" :-)](https://www.ebike-gebrauchtundguenstig.de/) 
 
-[Nee Generation at Alibaba](https://www.alibaba.com/product-detail/BLDC-Controller-LCD-DISPLAY-EN06-for_1600971982931.html)
+[New Generation at Alibaba](https://www.alibaba.com/product-detail/BLDC-Controller-LCD-DISPLAY-EN06-for_1600971982931.html)
 
 
 Self made EBiCS compatible controller of [arozhkov2001](https://www.pedelecforum.de/forum/index.php?members/arozhkov2001.77008/):  
