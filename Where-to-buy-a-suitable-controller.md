@@ -1,5 +1,3 @@
-[6 FET aluminium case from Aliexpress](https://www.aliexpress.com/item/4000038619326.html)  
-
 [6 FET battery case integrated as NCM spare part](https://www.leoncycle.com.au/~813)
 
 [12 FET aluminium case](https://www.ebike-solutions.com/de/shop/pedelec-e-bike-teile/controller/ebs-controller-36v-15a.html)
