@@ -1,7 +1,5 @@
 [6 FET aluminium case from Aliexpress](https://www.aliexpress.com/item/4000038619326.html)  
 
-[12 FET New Generation aluminium case from Aliexpress](https://www.aliexpress.com/item/1005002711701202.html?)  (now potted based on a review but see [[1]](https://endless-sphere.com/sphere/threads/lishui-open-source-firmware-project-kingmeter-5s.106862/post-1770466))
-
 [6 FET battery case integrated as NCM spare part](https://www.leoncycle.com.au/~813)
 
 [12 FET aluminium case](https://www.ebike-solutions.com/de/shop/pedelec-e-bike-teile/controller/ebs-controller-36v-15a.html)
