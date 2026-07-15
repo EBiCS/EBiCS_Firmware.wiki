@@ -53,7 +53,8 @@ Some Lishui controllers are offered in a bundle with a suitable bottom bracket t
 this value combines all calibration factors of the sensors. Just take a test ride and increase / decrease the value according to your wishes  
 ## throttle settings
 ### Throttle offset
-this is the ADC-value at closed throttle. Print out adcData[1] in debug mode, to see the value. Set Throttle offset to a little higher value to prevent the motor starting, if the value drifts a little with time or temperature. Read adcData[6] for the torque signal on AD1.
+this is the ADC-value at closed throttle. Print out adcData[1] in debug mode, to see the value. Set Throttle offset to a little higher value to prevent the motor starting, if the value drifts a little with time or temperature. Read adcData[6] for the torque signal on AD1.  
+This value is automatically set at startup meanwhile. 
 ### Throttle max
 this is the ADC-value at full throttle. Set a little lower than the printed value to get the full current.
 ### Motor direction Reverse
@@ -63,8 +64,8 @@ The assist level is scaled with the speed. Same idea as the indiviual ride modes
 ![individual mode](https://www.pedelecforum.de/forum/proxy.php?image=https%3A%2F%2F2.bp.blogspot.com%2F-2Go7sUV4TM0%2FVfNOVOjB0QI%2FAAAAAAADGb8%2FNlziXECYZIs%2Fs320%2FScreenshot_2015-09-11-23-43-55.png&hash=90e819da5b4493e88da89ea363ae269b)
 ### Throttle Override
 The throttle overrides the PAS level, if the signal is higher. Same in Torquesensor mode, if the torque signal is higher, than the power proportional setpoint, the pure torque signal is used. Works as a "startup-boost".
-### Limit Throttle to 6 kph
-Comment in the legel_flag in the main.h
+### Enabe Legal Mode
+If you enable this option, the controller limits the max speed of the motor to the set limit and the throttle only works only up to 6kph, if you are not pedaling.
 ## Bike and Motor settings
 ### Wheel circumference
 in mm for correct speed calculation
