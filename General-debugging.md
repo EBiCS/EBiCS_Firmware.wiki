@@ -5,7 +5,7 @@ Connect an USB-UART converter or an UART Bluetooth module to the display connect
 
 Start a terminal program like HTERM on your PC/Mobile and connect to the controller with 56000 BAUD. Set the new line command to CR/LF.
 
-To get basic information about relevant paramaters edit line 1045 (recently) to:  
+To get basic information about relevant paramaters edit line 1099 (recently) to:  
 
 sprintf_(buffer, "%d, %d, %d, %d, %d, %d, %d, %d, %d\r\n", adcData[1],adcData[6], uint32_torque_cumulated>>5, MS.i_q_setpoint, uint32_PAS, int32__temp_current_target , MS.i_d,MS.i_q, SystemState);
 
