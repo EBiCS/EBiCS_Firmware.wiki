@@ -23,7 +23,7 @@ See the [instruction in the Kunteng wiki](https://github.com/stancecoke/BMSBatte
 
 ## PAS settings
 The controller works in "torque simulation" mode, if the option "Torquesensor" is not activated. This chart shows the working principle:  
-![torque simulation](https://www.pedelecforum.de/forum/proxy.php?image=https%3A%2F%2Fendless-sphere.com%2Fforums%2Fdownload%2Ffile.php%3Fid%3D221915&hash=464eb26797863b8359e5805f967a6baf)
+![torque simulation](https://github.com/EBiCS/EBiCS_Firmware/blob/master/Documentation/simple%20PAS%20mode.jpg)
 ### Timeout
 time until the motor stops, if no PAS pulse is detected. 8000 = 1s
 ### Ramp end
