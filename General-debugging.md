@@ -1,6 +1,6 @@
 If you can't get your system running, please flash the controller with display type "Debug" setting and look at the UART data, the controller is sending @56000 BAUD.
 
-Connect an USB-UART converter or an UART Bluetooth module to the display connector of your controller:  
+Connect an USB-UART converter or an UART Bluetooth module to the display connector of your controller. Caution this is the view on the connector of the display. On the controller it is mirrored!  
 ![Wiring](https://github.com/EBiCS/EBiCS_Firmware/blob/master/Documentation/Hardware_Connection_For_Debugging.PNG.jpg) 
 
 Start a terminal program like HTERM on your PC/Mobile and connect to the controller with 56000 BAUD. Set the new line command to CR/LF.
